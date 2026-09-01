@@ -1,6 +1,6 @@
 # DeskBuddy
 
-A touch and motion-reactive desk companion built on an ESP32-C3, by [tinkrwave](https://youtube.com/@tinkrwave).
+A touch and motion-reactive desk companion built on an ESP32-C3, by [tinkrwave](https://youtu.be/sDQmVEprphE).
 
 DeskBuddy has a small blob-eyed face on a 0.96" OLED, reacts differently depending on how you touch or move it, shows the time and weather, pings you with phone notifications and Google Maps directions over Bluetooth, and reminds people to subscribe. Everything is hand-wired into a brass frame - no PCB.
 
